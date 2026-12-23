@@ -5,11 +5,14 @@
 
 Estudo Ciência da Computação na SPTech e faço estágio em Ciência de Dados no Itaú Unibanco. Trabalho com modelos de linguagem em Python: crio prompts e avalio a qualidade das respostas com **LLM as a Judge**.
 
-Antes passei por engenharia de dados, com PySpark e AWS em arquitetura Data Mesh, e por back-end, com APIs em Java e C#. Hoje também estudo Machine Learning na especialização da DeepLearning.AI e Stanford.
+Antes passei por engenharia de dados, com PySpark e AWS em arquitetura Data Mesh, e por back-end, com APIs em Java e C#. Hoje também estudo Machine Learning na especialização da DeepLearning.AI e Stanford, com Andrew Ng.
 
 [LinkedIn](https://www.linkedin.com/in/jodro-assis/) &nbsp;·&nbsp; [E-mail](mailto:jodro.assis@gmail.com)
 
 ### Projetos
+
+**[Machine Learning Specialization](https://github.com/jodroassis/machine-learning-specialization)** (em andamento)<br>
+Anotações, laboratórios e implementações próprias do curso, da regressão linear às redes neurais.
 
 **[Toomate](https://github.com/toomate/backend)**<br>
 Gestão de estoque, compras e finanças para um restaurante. Projeto em equipe, com API em Spring Boot, Redis, RabbitMQ e S3, e [front-end](https://github.com/toomate/frontend) em JavaScript.
