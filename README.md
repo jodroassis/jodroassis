@@ -12,7 +12,7 @@ Antes passei por engenharia de dados, com PySpark e AWS em arquitetura Data Mesh
 ### Projetos
 
 **[Machine Learning Specialization](https://github.com/jodroassis/machine-learning-specialization)** (em andamento)<br>
-Anotações, laboratórios e implementações próprias do curso, da regressão linear às redes neurais.
+Exercícios resolvidos em NumPy. Até agora: regressão linear, descida de gradiente e vetorização.
 
 **[Toomate](https://github.com/toomate/backend)**<br>
 Gestão de estoque, compras e finanças para um restaurante. Projeto em equipe, com API em Spring Boot, Redis, RabbitMQ e S3, e [front-end](https://github.com/toomate/frontend) em JavaScript.
