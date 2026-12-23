@@ -1,10 +1,10 @@
 ### Hello World! Eu sou o João Assis 👋
 
 # 💫 Sobre mim
-🎓 Estudante de Ciência da Computação na **SPTech**, com foco em desenvolvimento back-end.<br>
-💼 Atualmente estagiando como dev back-end com **Java** e **C#**, em transição para um time de **engenharia e ciência de dados**.<br>
-🚀 Minha jornada está na interseção entre engenharia de software e dados — gosto de entender o *porquê* por trás das decisões técnicas.<br>
-📚 No momento estou aprofundando em **Spring Boot**, **microsserviços** e **cloud computing (AWS)**.<br>
+🎓 Estudante de Ciência da Computação na **SPTech**.<br>
+💼 Estagiário em **Ciência de Dados** no Itaú, com **LLMs**, **Python**, **SQL** e **AWS**.<br>
+🚀 Já passei por **engenharia de dados** e por **back-end** com Java e C#.<br>
+📚 Estudando **Machine Learning** na especialização da DeepLearning.AI e Stanford.<br>
 📫 Fique à vontade para me chamar para colaborar em projetos ou trocar ideias!
 
 ## 🌐 Socials
