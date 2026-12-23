@@ -30,4 +30,4 @@ API REST com autenticação JWT e testes unitários em JUnit e Mockito.
 **Back-end:** Java, Spring Boot, C#, .NET, Node.js, MySQL, RabbitMQ, Apache Solr<br>
 **Dia a dia:** Git, Docker, Terraform, Postman
 
-<sub>O gráfico do topo é um k-means de verdade, rodando até convergir. <a href="assets/gerar_header.py">Veja o código</a>.</sub>
+<sub>No topo, uma rede neural aprende a separar duas classes. Ponto vazado é erro; ponto cheio, acerto. <a href="assets/gerar_header.py">Veja o código</a>.</sub>
